@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tejas Menneni</title>
+<meta name="description" content="Research software and projects by Tejas Menneni.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Barlow+Condensed:wght@600&display=swap">
+<style>
+:root{--base:#faf9f6;--ink:#111;--soft:#55534e;--line:#dddad3;--fill:#cfcbc2;--primary:#a3142a;--accent:#0b57d0;--on-accent:#fff;--r:6px;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--base:#0e0e10;--ink:#f4f4f5;--soft:#a9a9b0;--line:#303036;--fill:#4a4a52;--primary:#ff7385;--accent:#7ab0ff;--on-accent:#0e0e10;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:400 17px/24px "Atkinson Hyperlegible Next",Verdana,sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,.brand,td{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:var(--r)}
+.wrap{max-width:1136px;margin:0 auto;padding:0 24px}
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:48px}
+.brand{display:flex;align-items:center;gap:8px;font-size:20px}
+.brand svg{width:32px;height:32px;display:block}
+.links{display:flex;gap:24px;padding:0;margin:0;list-style:none}
+.intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px 48px;align-items:end;padding-top:64px;padding-bottom:48px}
+h1{font-size:80px;line-height:72px;letter-spacing:-.03em;margin:0}
+.lead{font-size:20px;line-height:32px;margin:0;max-width:576px}
+.find p{max-width:640px;margin:0 0 16px}
+figure{margin:32px 0 0}
+.strip{display:grid;grid-template-columns:176px minmax(0,1fr);gap:0 16px}
+.lanes{display:grid;grid-template-rows:repeat(3,44px);row-gap:20px;align-items:center;margin:0;padding:0;list-style:none;line-height:20px}
+.strip svg{display:block;width:100%;height:172px;overflow:visible}
+.ev{fill:var(--primary)}.no{fill:var(--fill)}.ab{fill:none;stroke:var(--ink);stroke-width:2;vector-effect:non-scaling-stroke}.ni{fill:var(--soft)}.un{fill:none}
+.key{display:flex;flex-wrap:wrap;gap:4px 24px;list-style:none;margin:16px 0 8px;padding:0;font-size:15px}
+.key li{display:flex;align-items:center;gap:8px}
+.key i{width:16px;height:16px}
+figcaption{color:var(--soft);font-size:15px;max-width:704px}
+main.wrap{padding-top:64px}
+section{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px 48px;padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:36px;line-height:40px;letter-spacing:-.02em;margin:0;max-width:368px;text-wrap:balance}
+section p{margin:0 0 16px;max-width:608px}
+section .body>:last-child{margin-bottom:0}
+.scroll{overflow-x:auto;margin:0 0 24px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 16px 8px 0;border-bottom:1px solid var(--line);font-weight:400;vertical-align:bottom}
+thead th{color:var(--soft);font-size:15px}
+th[scope=col]+th[scope=col],td{text-align:right}
+th:last-child,td:last-child{padding-right:0}
+td{font-size:24px;line-height:24px;font-weight:600;white-space:nowrap}
+.find td{font-size:40px;line-height:40px;letter-spacing:-.02em}
+td.hot{color:var(--primary)}
+.limit{color:var(--soft);font-size:15px}
+.cta{display:inline-flex;align-items:center;height:48px;padding:0 24px;border-radius:var(--r);background:var(--accent);color:var(--on-accent);font-weight:700;text-decoration:none;margin:0 16px 0 0}
+.works{padding:0;list-style:none;margin:0}
+.works li{padding:0 0 16px;max-width:608px}
+.works span{display:block;color:var(--soft);overflow-wrap:anywhere;font-size:15px}
+footer{border-top:1px solid var(--line);padding:24px 0 48px;color:var(--soft);font-size:15px}
+footer p{margin:0}
+@media (max-width:800px){.wrap{padding:0 16px}.intro,section{grid-template-columns:minmax(0,1fr)}.intro{padding-top:32px;padding-bottom:32px}h1{font-size:56px;line-height:56px}h2{font-size:32px;line-height:32px;max-width:none}section{padding:32px 0}main.wrap{padding-top:48px}.cta{display:flex;width:fit-content;margin:0 0 16px}.strip{grid-template-columns:88px minmax(0,1fr);gap:0 8px}.lanes{font-size:15px}.find td{font-size:28px}th,td{padding-right:8px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="var(--ink)"/><path d="M6 10h20M6 16h8" stroke="var(--base)" stroke-width="4"/><path d="M14 16h12" stroke="#ff5c72" stroke-width="4"/><path d="M7 21.5h18v3H7z" fill="none" stroke="var(--base)" stroke-width="1.5"/></svg>Projects</div><ul class="links"><li><a href="https://github.com/TSFIRE99-bot">GitHub</a></li><li><a href="https://orcid.org/0009-0005-2509-1847">ORCID</a></li></ul></div></div>
+<header class="wrap">
+<div class="intro"><h1>Tejas Menneni</h1>
+<p class="lead">I'm a high school senior in central Ohio. I study when a medical number can be trusted, and whether the person it describes can understand it.</p></div>
+<div class="find">
+<p>One heart rhythm detector, two settings. Their sensitivity scores match, but the setting that declines poor signal caught less of the atrial fibrillation.</p>
+<div class="scroll"><table><thead><tr><th scope="col">84 long heart recordings, 1,961 hours</th><th scope="col">Always answers</th><th scope="col">Declines poor signal</th></tr></thead><tbody>
+<tr><th scope="row">Sensitivity on the time it answered</th><td>94.7%</td><td>94.8%</td></tr>
+<tr><th scope="row">Share of all atrial fibrillation time caught</th><td>91.7%</td><td>84.1%</td></tr></tbody></table></div></div>
+<figure>
+<div class="strip"><ul class="lanes"><li>Expert reference</li><li>Always answers</li><li>Declines poor signal</li></ul><svg viewBox="0 0 1000 172" preserveAspectRatio="none" role="img" aria-labelledby="strip-t"><title id="strip-t">Four hours of one recording as three horizontal bands: the expert reference, a detector that always answers, and a detector that declines poor signal and gives no answers in this window.</title><rect class="no" x="0.00" y="0" width="106.52" height="44"/><rect class="ev" x="106.52" y="0" width="5.17" height="44"/><rect class="no" x="111.69" y="0" width="12.78" height="44"/><rect class="ev" x="124.47" y="0" width="5.26" height="44"/><rect class="no" x="129.73" y="0" width="22.20" height="44"/><rect class="ev" x="151.93" y="0" width="3.26" height="44"/><rect class="no" x="155.19" y="0" width="7.50" height="44"/><rect class="ev" x="162.70" y="0" width="8.19" height="44"/><rect class="no" x="170.89" y="0" width="1.98" height="44"/><rect class="ev" x="172.87" y="0" width="5.10" height="44"/><rect class="no" x="177.97" y="0" width="22.72" height="44"/><rect class="ev" x="200.69" y="0" width="0.40" height="44"/><rect class="no" x="201.09" y="0" width="0.71" height="44"/><rect class="ev" x="201.80" y="0" width="0.35" height="44"/><rect class="no" x="202.15" y="0" width="1.26" height="44"/><rect class="ev" x="203.41" y="0" width="1.27" height="44"/><rect class="no" x="204.68" y="0" width="8.65" height="44"/><rect class="ev" x="213.33" y="0" width="9.23" height="44"/><rect class="no" x="222.57" y="0" width="0.38" height="44"/><rect class="ev" x="222.94" y="0" width="0.30" height="44"/><rect class="no" x="223.17" y="0" width="1.24" height="44"/><rect class="ev" x="224.42" y="0" width="652.45" height="44"/><rect class="no" x="876.86" y="0" width="1.36" height="44"/><rect class="ev" x="878.22" y="0" width="121.78" height="44"/><rect class="ev" x="0.00" y="64" width="55.98" height="44"/><rect class="ab" x="55.98" y="64" width="0.30" height="44"/><rect class="ev" x="56.02" y="64" width="404.58" height="44"/><rect class="no" x="460.60" y="64" width="4.67" height="44"/><rect class="ev" x="465.27" y="64" width="174.30" height="44"/><rect class="ab" x="639.57" y="64" width="0.30" height="44"/><rect class="ev" x="639.70" y="64" width="360.30" height="44"/><rect class="ab" x="0.00" y="128" width="1000.00" height="44"/></svg></div>
+<ul class="key"><li><i style="background:var(--primary)"></i>Atrial fibrillation</li><li><i style="background:var(--fill)"></i>Other rhythm</li><li><i style="border:2px solid var(--ink)"></i>No answer given</li></ul>
+<figcaption>Four hours of record 122 in the Long-Term AF Database, the record where the two settings differed most in answered time. The second setting gave no answer for this whole window. The detector is a published one; I measured it with timeledger.</figcaption>
+</figure>
+</header>
+<main class="wrap">
+<section><h2>Does an accuracy score count the time a monitor stayed silent?</h2>
+<div class="body"><p>Often it doesn't. Monitors lose contact, refuse noisy stretches or split one episode into several alarms. I built timeledger, an R package that labels every second as answered, declined, missing or unknown, so each score can be traced to the time behind it.</p>
+<p>I froze the analysis plan before running a detector. On all 109 recordings, the package's atrial fibrillation counts and durations agreed with epicmp, the standard PhysioNet evaluation program. On the 84 long recordings, changing only the rule for matching episodes moved measured episode sensitivity from 96% to 46%.</p>
+<p class="limit">Limits: the detector is from 2009, the package has no known outside users yet, and its CRAN review is pending.</p>
+<p><a href="https://github.com/TSFIRE99-bot/timeledger">Code and results</a>, <a href="https://tsfire99-bot.github.io/timeledger/">documentation</a> and <a href="https://doi.org/10.5281/zenodo.24489065">Zenodo archive</a></p></div></section>
+<section><h2>What breaks first when a wearable ECG gets noisy?</h2>
+<div class="body"><p>My watch tracked my pulse well when I was still but not while I was running. I taught myself signal processing and tested four atrial fibrillation classifiers with real recorded noise on 21,799 ECGs from 18,869 patients. The models were trained on a different dataset.</p>
+<div class="scroll"><table><thead><tr><th scope="col">Same 21,799 ECGs</th><th scope="col">Clean</th><th scope="col">Heavy electrode motion</th></tr></thead><tbody>
+<tr><th scope="row">Gradient boosting: false alarms</th><td>1.0%</td><td class="hot">13.9%</td></tr>
+<tr><th scope="row">Gradient boosting: missed cases</th><td>15.8%</td><td>27.5%</td></tr>
+<tr><th scope="row">Neural network: false alarms</th><td>1.6%</td><td>1.7%</td></tr>
+<tr><th scope="row">Neural network: missed cases</th><td>13.7%</td><td class="hot">50.3%</td></tr></tbody></table></div>
+<p>The false alarms started in beat detection. Against cardiologists' labels, the beat detector added about 15 false beats a minute. On the internal test set, giving gradient boosting the clean beat timings cut its false alarms from 18% to under 2%. It also raised missed cases from 24% to 34%, so better beat timing alone isn't a fix.</p>
+<p class="limit">Limits: the noise in these tests was recorded separately and added to the ECGs, so it may not match a watch worn in daily life.</p>
+<p><a class="cta" href="https://tsfire99-bot.github.io/wearable-ecg-noise-stress-test/demo/">Try the live demo</a> <a href="https://github.com/TSFIRE99-bot/wearable-ecg-noise-stress-test">Code and results</a> and <a href="https://doi.org/10.5281/zenodo.24042752">Zenodo archive</a></p></div></section>
+<section><h2>Do two diabetes-related conditions leave the same mark on fat tissue?</h2>
+<div class="body"><p>I re-analyzed two public datasets covering 40 fat tissue samples. After correcting for multiple tests, 13,124 probes differed between insulin-resistant and insulin-sensitive samples. None differed between type 2 diabetes and normal glucose tolerance.</p>
+<p class="limit">Limits: the groups are small and come from separate studies, so technical differences could explain part of the gap. The preprint has not been peer reviewed.</p>
+<p><a href="https://doi.org/10.20944/preprints202611.0483.v1">Read the preprint</a> or <a href="https://github.com/TSFIRE99-bot/adipose-t2d-insulin-resistance">see the code</a></p></div></section>
+<section><h2>Does the person understand the number?</h2>
+<div class="body"><p>I founded Free Medical Screenings, a clinician-supervised program that brings blood pressure, glucose, BMI, pulse and vision checks to shelters, senior homes and community centers around Columbus.</p>
+<p>At one event a woman declined every test because she was afraid of what the results might show. A nurse practitioner explained what each test measured, and she chose three of the five. Now every station explains first and asks second, and people leave with a provider-checked guide to their results. We don't keep a copy unless they ask us to.</p></div></section>
+<section><h2>Can a family prove it owns its home?</h2>
+<div class="body"><p>When a homeowner dies and nobody files the paperwork, the family can keep living in a house they can't prove they own. HomeKeep looks up a Franklin County deed, asks a few questions and gives the family a plan they can print. I built it with three other students for the Congressional App Challenge and coded the main backend. It is available in English, Spanish and Somali; the translations were made with AI and haven't been checked by native speakers.</p>
+<p><a href="https://www.myhomekeep.org">Use HomeKeep</a> or <a href="https://github.com/TSFIRE99-bot/hometitlecheckup">see the code</a></p></div></section>
+<section><h2>Papers, software and talks</h2>
+<div class="body"><ul class="works">
+<li>Contrast in transcriptomic associations between type 2 diabetes and insulin resistance in human subcutaneous adipose tissue: an exploratory re-analysis of two public microarray cohorts<span>Preprint, not peer reviewed, 2026. <a href="https://doi.org/10.20944/preprints202611.0483.v1">10.20944/preprints202611.0483.v1</a></span></li>
+<li>timeledger, R package version 0.1.0<span>Software, 2026. <a href="https://doi.org/10.5281/zenodo.24489065">10.5281/zenodo.24489065</a></span></li>
+<li>ecgrobust, code for the wearable ECG noise test<span>Software, 2026. <a href="https://doi.org/10.5281/zenodo.24042752">10.5281/zenodo.24042752</a></span></li>
+</ul></div></section>
+</main>
+<footer><div class="wrap"><p>Tejas Menneni, central Ohio</p></div></footer>
+</body>
+</html>
